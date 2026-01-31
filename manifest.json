@@ -1,0 +1,17 @@
+{
+  "name": "CASLINK Cloud Vault",
+  "short_name": "Vault",
+  "description": "Premium Cloud Inventory Management",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#E5D1B0",
+  "theme_color": "#8B1D1D",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3233/3233515.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
